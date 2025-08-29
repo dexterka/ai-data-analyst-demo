@@ -1,0 +1,14 @@
+name: pwc
+channels:
+  - conda-forge
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - streamlit
+  - ipykernel
+  - openai
+  - python-dotenv
+  - pandas
+  - pandasql
+  - openpyxl
+prefix: /home/dexterka/miniconda3/envs/pwc
